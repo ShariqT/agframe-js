@@ -1,0 +1,9 @@
+{
+  "name": "@tribes/agframe-js",
+  "version": "0.1.3",
+  "license": "MIT",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "excludes": "./tests/"
+}
